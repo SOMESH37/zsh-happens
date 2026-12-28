@@ -1,0 +1,17 @@
+{
+  "Profiles": [
+    {
+      "Name": "Window",
+      "Guid": "zsh-happens-window",
+      "Dynamic Profile Parent Name": "Drop-down",
+      "Has Hotkey": false,
+      "Window Type": 0,
+      "Screen": -1,
+      "Space": 0,
+      "Columns": 120,
+      "Rows": 35,
+      "Width Percentage": -1,
+      "Height Percentage": -1
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+dart-code.dart-code
+dart-code.flutter
+esbenp.prettier-vscode
+kisstkondoros.vscode-gutter-preview
+ms-azuretools.vscode-containers
+ms-vscode-remote.remote-containers
+pflannery.vscode-versionlens
+pkief.material-icon-theme
+streetsidesoftware.code-spell-checker
+usernamehw.errorlens
+waderyan.gitblame

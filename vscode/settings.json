@@ -1,0 +1,130 @@
+{
+  // Privacy: no telemetry, no experiments, no self-updates (Homebrew updates the app)
+  "telemetry.telemetryLevel": "off",
+  "telemetry.feedback.enabled": false,
+  "telemetry.editStats.enabled": false,
+  "geminicodeassist.enableTelemetry": false,
+  "workbench.enableExperiments": false,
+  "workbench.settings.enableNaturalLanguageSearch": false,
+  "update.mode": "none",
+
+  // Formatters
+  "[html]": { "editor.defaultFormatter": "vscode.html-language-features" },
+  "[javascript]": { "editor.defaultFormatter": "esbenp.prettier-vscode" },
+  "[json]": { "editor.defaultFormatter": "esbenp.prettier-vscode" },
+  "[jsonc]": { "editor.defaultFormatter": "esbenp.prettier-vscode" },
+  "[typescript]": { "editor.defaultFormatter": "esbenp.prettier-vscode" },
+  "[svelte]": { "editor.defaultFormatter": "svelte.svelte-vscode" },
+
+  // Editor
+  "editor.fontFamily": "FiraCode Nerd Font",
+  "editor.fontLigatures": true,
+  "editor.cursorBlinking": "expand",
+  "editor.cursorSmoothCaretAnimation": "on",
+  "editor.cursorWidth": 3,
+  "editor.codeActionsOnSave": {
+    "source.fixAll": "always",
+    "source.fixAll.ts": "always",
+    "source.organizeImports": "always",
+    "source.quickFix": "explicit"
+  },
+  "editor.foldingImportsByDefault": true,
+  "editor.formatOnPaste": true,
+  "editor.formatOnSave": true,
+  "editor.formatOnType": true,
+  "editor.lineNumbers": "on",
+  "editor.smoothScrolling": true,
+  "editor.stickyScroll.enabled": true,
+  "editor.suggest.snippetsPreventQuickSuggestions": true,
+  "editor.suggestSelection": "first",
+  "editor.tabCompletion": "onlySnippets",
+  "editor.unicodeHighlight.invisibleCharacters": false,
+  "editor.wordBasedSuggestions": "allDocuments",
+  "editor.wordWrap": "on",
+  "diffEditor.codeLens": true,
+  "window.zoomLevel": -1,
+
+  // Files, Git, workspace
+  "explorer.confirmDragAndDrop": false,
+  "explorer.fileNesting.enabled": true,
+  "explorer.fileNesting.expand": false,
+  "files.autoSave": "afterDelay",
+  "files.autoSaveWhenNoErrors": true,
+  "git.enableSmartCommit": true,
+  "git.openRepositoryInParentFolders": "never",
+  "git.confirmSync": false,
+  "js/ts.updateImportsOnFileMove.enabled": "never",
+  "security.workspace.trust.untrustedFiles": "open",
+
+  // Terminal
+  "terminal.integrated.fontFamily": "FiraCode Nerd Font",
+  "terminal.integrated.cursorBlinking": true,
+  "terminal.integrated.sendKeybindingsToShell": true,
+  "terminal.integrated.smoothScrolling": true,
+  "terminal.integrated.enableMultiLinePasteWarning": "never",
+  "terminal.integrated.macOptionIsMeta": true,
+
+  // Workbench
+  "workbench.colorCustomizations": { "editorCursor.foreground": "#f2ff03" },
+  "workbench.iconTheme": "material-icon-theme",
+  "workbench.editor.pinnedTabSizing": "compact",
+  "workbench.list.smoothScrolling": true,
+  "workbench.startupEditor": "none",
+  "workbench.editor.empty.hint": "hidden",
+  "workbench.browser.openLocalhostLinks": false,
+  "workbench.editor.customLabels.patterns": {
+    "**/routes/{+server,+layout,+page,+error}.{svelte,ts,server.ts,js,server.js}": "/ (${filename}.${extname})",
+    "**/routes/*/{+server,+layout,+page,+error}.{svelte,ts,server.ts,js,server.js}": "/${dirname} (${filename}.${extname})",
+    "**/routes/*/*/{+server,+layout,+page,+error}.{svelte,ts,server.ts,js,server.js}": "/${dirname(1)}/${dirname} (${filename}.${extname})",
+    "**/routes/*/*/*/{+server,+layout,+page,+error}.{svelte,ts,server.ts,js,server.js}": "/${dirname(2)}/${dirname(1)}/${dirname} (${filename}.${extname})",
+    "**/routes/**/*/*/*/*/{+server,+layout,+page,+error}.{svelte,ts,server.ts,js,server.js}": "…/${dirname(2)}/${dirname(1)}/${dirname} (${filename}.${extname})"
+  },
+
+  // JSON schemas: only download from these sites
+  "json.schemaDownload.trustedDomains": {
+    "https://developer.microsoft.com/json-schemas/": true,
+    "https://github.com/fastfetch-cli/fastfetch/raw/master/doc/json_schema.json": true,
+    "https://json-schema.org/": true,
+    "https://json.schemastore.org/": true,
+    "https://raw.githubusercontent.com/devcontainers/spec/": true,
+    "https://raw.githubusercontent.com/microsoft/vscode/": true,
+    "https://schemastore.azurewebsites.net/": true,
+    "https://www.schemastore.org/": true
+  },
+
+  // Dart, Flutter, web
+  "dart.flutterCreatePlatforms": ["android", "ios"],
+  "dart.closingLabelsTextStyle": "italic",
+  "dart.debugExternalPackageLibraries": false,
+  "dart.debugSdkLibraries": false,
+  "dart.devToolsLocation": { "default": "beside", "inspector": "sidebar" },
+  "dart.documentation": "full",
+  "dart.mcpServer": true,
+  "dart.previewFlutterUiGuides": true,
+  "dart.previewFlutterUiGuidesCustomTracking": true,
+  "dart.renameFilesWithClasses": "prompt",
+  "dart.updateImportsOnRename": false,
+  "svelte.enable-ts-plugin": true,
+  "tailwindCSS.classAttributes": ["class", "className", "ngClass", "class:list", "classes"],
+
+  // Containers (Podman)
+  "dev.containers.dockerPath": "podman",
+  "dev.containers.copyGitConfig": false,
+  "dev.containers.gitCredentialHelperConfigLocation": "none",
+  "containers.containerClient": "com.microsoft.visualstudio.containers.podman",
+  "containers.orchestratorClient": "com.microsoft.visualstudio.orchestrators.podmancompose",
+  "remote.autoForwardPortsSource": "hybrid",
+  "remote.antigravityDevContainers.enableSSHAgentForwarding": false,
+
+  // AI tools
+  "github.copilot.enable": { "*": false, "plaintext": false, "markdown": false, "scminput": false, "typescript": true, "dart": true },
+  "github.copilot.chat.codesearch.enabled": true,
+  "github.copilot.nextEditSuggestions.enabled": false,
+  "geminicodeassist.beta.enableGeneratedCodeDocumentationView": true,
+  "chatgpt.commentCodeLensEnabled": false,
+  "chat.viewSessions.orientation": "stacked",
+  "chat.mcp.gallery.enabled": true,
+  "chat.editor.codex.preferAgentHost": true,
+  "chat.agentHost.codexAgent.enabled": true,
+  "antigravity.marketplaceGalleryItemURL": ""
+}

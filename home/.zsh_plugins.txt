@@ -1,0 +1,14 @@
+# antidote plugin list (order matters)
+zsh-users/zsh-completions path:src kind:fpath
+
+# oh-my-zsh pieces without the framework
+getantidote/use-omz
+ohmyzsh/ohmyzsh path:lib
+ohmyzsh/ohmyzsh path:plugins/sudo
+ohmyzsh/ohmyzsh path:plugins/safe-paste
+ohmyzsh/ohmyzsh path:plugins/colored-man-pages
+
+# fzf-tab after compinit, before widget-wrapping plugins
+Aloxaf/fzf-tab
+zsh-users/zsh-autosuggestions
+zdharma-continuum/fast-syntax-highlighting

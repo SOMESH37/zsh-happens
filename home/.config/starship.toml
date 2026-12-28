@@ -1,0 +1,56 @@
+"$schema" = 'https://starship.rs/config-schema.json'
+
+add_newline = false
+format = '$directory$git_branch$git_state$git_status$character'
+right_format = '$status$cmd_duration$time'
+
+[directory]
+# bright cyan from the terminal's own palette
+style = 'bold bright-cyan'
+# full path: ~/... inside home, absolute elsewhere
+truncation_length = 0
+truncate_to_repo = false
+
+[git_branch]
+format = '[$branch]($style) '
+style = 'bright-black'
+
+[git_state]
+format = '[$state( $progress_current/$progress_total)]($style) '
+style = 'red'
+
+[git_status]
+format = '([$all_status$ahead_behind]($style))'
+style = 'yellow'
+conflicted = '=${count} '
+stashed = '*${count} '
+deleted = '-${count} '
+renamed = '»${count} '
+modified = '!${count} '
+typechanged = ''
+staged = '+${count} '
+untracked = '?${count} '
+ahead = '⇡${count} '
+behind = '⇣${count} '
+diverged = '⇡${ahead_count} ⇣${behind_count} '
+
+[character]
+success_symbol = '[❯](bold green)'
+error_symbol = '[❯](bold red)'
+
+[status]
+disabled = false
+format = '[✘ $status]($style) '
+style = 'red'
+
+[cmd_duration]
+min_time = 0
+show_milliseconds = true
+format = '[$duration]($style) '
+style = 'yellow'
+
+[time]
+disabled = false
+time_format = '%H:%M:%S'
+format = '[$time]($style)'
+style = 'bright-black'

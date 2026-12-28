@@ -1,0 +1,5 @@
+{
+  "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/master/doc/json_schema.json",
+  "logo": { "padding": { "left": 1 } },
+  "modules": ["title","separator","os","host","kernel","packages","shell","display","de","wm","wmtheme","theme","icons","terminal","terminalfont","memory","swap","poweradapter","localip","dns","publicip","weather","break","colors"]
+}

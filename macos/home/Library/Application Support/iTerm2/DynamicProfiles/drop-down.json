@@ -1,0 +1,170 @@
+{
+  "Profiles": [
+    {
+      "Name": "Drop-down",
+      "Guid": "zsh-happens-drop-down",
+      "Normal Font": "FiraCodeNF-Reg 12",
+      "ASCII Ligatures": true,
+      "Blinking Cursor": true,
+      "Cursor Type": 1,
+      "Cursor Smooth Blink": true,
+      "Cursor Smooth Slide": true,
+      "Animate Movement": true,
+      "Silence Bell": true,
+      "Terminal Type": "xterm-256color",
+      "Transparency": 0.2,
+      "Initial Use Transparency": true,
+      "Option Key Sends": 2,
+      "Right Option Key Sends": 2,
+      "Custom Directory": "Recycle",
+      "Columns": 120,
+      "Rows": 35,
+      "Screen": -2,
+      "Space": -1,
+      "Window Type": 2,
+      "Height Percentage": 50.0,
+      "Width Percentage": 100.0,
+      "Has Hotkey": true,
+      "HotKey Activated By Modifier": false,
+      "HotKey Characters": "`",
+      "HotKey Characters Ignoring Modifiers": "`",
+      "HotKey Key Code": 50,
+      "HotKey Modifier Flags": 524288,
+      "HotKey Window Animates": true,
+      "HotKey Window AutoHides": true,
+      "HotKey Window Floats": true,
+      "HotKey Window Reopens On Activation": false,
+      "HotKey Window Dock Click Action": 0,
+      "Prompt Before Closing 2": 0,
+      "Show Mark Indicators": false,
+      "Background Color (Light)": {
+        "Red Component": 0.0807,
+        "Color Space": "sRGB",
+        "Blue Component": 0.121,
+        "Alpha Component": 1.0,
+        "Green Component": 0.0991
+      },
+      "Badge Color (Dark)": {
+        "Red Component": 1.0,
+        "Color Space": "sRGB",
+        "Blue Component": 1.0,
+        "Alpha Component": 0.5,
+        "Green Component": 1.0
+      },
+      "Badge Color (Light)": {
+        "Red Component": 1.0,
+        "Color Space": "sRGB",
+        "Blue Component": 1.0,
+        "Alpha Component": 0.5,
+        "Green Component": 1.0
+      },
+      "Bold Color (Light)": {
+        "Red Component": 1.0,
+        "Color Space": "sRGB",
+        "Blue Component": 1.0,
+        "Alpha Component": 1.0,
+        "Green Component": 1.0
+      },
+      "Cursor Color": {
+        "Red Component": 0.949,
+        "Color Space": "sRGB",
+        "Blue Component": 0.0118,
+        "Alpha Component": 1.0,
+        "Green Component": 1.0
+      },
+      "Cursor Color (Light)": {
+        "Red Component": 1.0,
+        "Color Space": "sRGB",
+        "Blue Component": 1.0,
+        "Alpha Component": 1.0,
+        "Green Component": 1.0
+      },
+      "Cursor Guide Color (Dark)": {
+        "Red Component": 0.7021,
+        "Color Space": "sRGB",
+        "Blue Component": 1.0,
+        "Alpha Component": 0.25,
+        "Green Component": 0.9268
+      },
+      "Cursor Guide Color (Light)": {
+        "Red Component": 0.7021,
+        "Color Space": "sRGB",
+        "Blue Component": 1.0,
+        "Alpha Component": 0.25,
+        "Green Component": 0.9268
+      },
+      "Cursor Text Color": {
+        "Red Component": 0.0706,
+        "Color Space": "sRGB",
+        "Blue Component": 0.0706,
+        "Alpha Component": 1.0,
+        "Green Component": 0.0706
+      },
+      "Cursor Text Color (Light)": {
+        "Red Component": 0.0,
+        "Color Space": "sRGB",
+        "Blue Component": 0.0,
+        "Alpha Component": 1.0,
+        "Green Component": 0.0
+      },
+      "Foreground Color (Light)": {
+        "Red Component": 0.862,
+        "Color Space": "sRGB",
+        "Blue Component": 0.862,
+        "Alpha Component": 1.0,
+        "Green Component": 0.862
+      },
+      "Keyboard Map": {
+        "0x7f-0x80000": {
+          "Text": "0x1b 0x7f",
+          "Action": 11
+        },
+        "f702-0x280000": {
+          "Text": "b",
+          "Action": 10
+        },
+        "f703-0x280000": {
+          "Text": "f",
+          "Action": 10
+        },
+        "f728-0x80000": {
+          "Text": "d",
+          "Action": 10
+        },
+        "0x7f-0x100000": {
+          "Text": "0x15",
+          "Action": 11
+        },
+        "f702-0x300000": {
+          "Text": "0x1",
+          "Action": 11
+        },
+        "f703-0x300000": {
+          "Text": "0x5",
+          "Action": 11
+        },
+        "f728-0x0": {
+          "Text": "0x4",
+          "Action": 11
+        }
+      },
+      "Match Background Color (Dark)": {
+        "Red Component": 0.997,
+        "Color Space": "P3",
+        "Blue Component": 0.3212,
+        "Alpha Component": 1.0,
+        "Green Component": 0.986
+      },
+      "Match Background Color (Light)": {
+        "Red Component": 0.997,
+        "Color Space": "P3",
+        "Blue Component": 0.3212,
+        "Alpha Component": 1.0,
+        "Green Component": 0.986
+      },
+      "Only The Default BG Color Uses Transparency": true,
+      "Use Separate Colors for Light and Dark Mode": true,
+      "Use Underline Color (Dark)": false
+    }
+  ]
+}
