@@ -1,0 +1,3 @@
+# Built from the .gschema.xml with: glib-compile-schemas schemas/
+schemas/gschemas.compiled
+*.bak

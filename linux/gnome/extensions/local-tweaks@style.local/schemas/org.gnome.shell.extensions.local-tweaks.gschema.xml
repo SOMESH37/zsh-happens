@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- After editing, recompile:  glib-compile-schemas schemas/ -->
+<schemalist>
+  <schema id="org.gnome.shell.extensions.local-tweaks"
+          path="/org/gnome/shell/extensions/local-tweaks/">
+
+    <key name="brightness-slider" type="s">
+      <choices>
+        <choice value="auto"/>
+        <choice value="show"/>
+        <choice value="hide"/>
+      </choices>
+      <default>'auto'</default>
+      <summary>Monitor brightness slider in quick settings</summary>
+      <description>
+        auto: show it only for monitors GNOME does not control itself
+        (GNOME controls a monitor's brightness when HDR is on).
+        show: always show it. hide: never show it.
+      </description>
+    </key>
+
+    <key name="scroll-move-enabled" type="b">
+      <default>true</default>
+      <summary>Super + horizontal scroll moves the focused window</summary>
+    </key>
+
+    <key name="scroll-move-invert" type="b">
+      <default>false</default>
+      <summary>Reverse the scroll direction</summary>
+    </key>
+
+  </schema>
+</schemalist>

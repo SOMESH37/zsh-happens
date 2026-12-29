@@ -1,15 +1,17 @@
-# Shared by Fedora and macOS. Plugins: antidote (~/.zsh_plugins.txt). Prompt: Starship.
+# Shared by Linux and macOS. Plugins: antidote (~/.zsh_plugins.txt). Prompt: Starship.
 # Environment variables (SDK paths) live in ~/.zshenv.
 if [[ $OSTYPE == darwin* ]]; then
   ANTIDOTE_HOME_DIR=$(brew --prefix)/opt/antidote/share/antidote
   FZF_KEYBINDINGS=$(brew --prefix)/opt/fzf/shell/key-bindings.zsh
   [[ -r $CARGO_HOME/env ]] && source $CARGO_HOME/env
-  [[ -d $HOME/dev/flutter/bin ]] && export PATH=$HOME/dev/flutter/bin:$PATH
 else
   ANTIDOTE_HOME_DIR=$HOME/.antidote
-  FZF_KEYBINDINGS=/usr/share/fzf/shell/key-bindings.zsh
-  [[ -d $HOME/Documents/flutter/bin ]] && export PATH=$PATH:$HOME/Documents/flutter/bin
+  # Fedora, Arch, then Debian/Ubuntu/Kali; the first one that exists
+  for FZF_KEYBINDINGS in /usr/share/fzf/{shell/,}key-bindings.zsh /usr/share/doc/fzf/examples/key-bindings.zsh; do
+    [[ -r $FZF_KEYBINDINGS ]] && break
+  done
 fi
+[[ -d $HOME/dev/flutter/bin ]] && export PATH=$HOME/dev/flutter/bin:$PATH
 [[ -n $ANDROID_HOME ]] && export PATH=$ANDROID_HOME/platform-tools:$PATH
 export PATH=$PATH:$HOME/.local/bin
 

@@ -1,0 +1,11 @@
+{
+  "uuid": "local-tweaks@style.local",
+  "name": "Local Tweaks",
+  "description": "Personal desktop tweaks: a brightness slider for external monitors in quick settings, and Super + horizontal scroll to move the focused window to the neighbouring workspace.",
+  "shell-version": [
+    "50",
+    "51"
+  ],
+  "version": 1,
+  "settings-schema": "org.gnome.shell.extensions.local-tweaks"
+}
