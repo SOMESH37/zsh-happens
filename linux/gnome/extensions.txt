@@ -1,0 +1,12 @@
+AlphabeticalAppGrid@stuarthayhurst
+azwallpaper@azwallpaper.gitlab.com
+blur-my-shell@aunetx
+clipboard-indicator@tudmotu.com
+color-picker@tuberry
+CoverflowAltTab@palatis.blogspot.com
+ddterm@amezin.github.com
+gsconnect@andyholmes.github.io
+just-perfection-desktop@just-perfection
+top-bar-organizer@julian.gse.jsts.xyz
+Vitals@CoreCoding.com
+windowgestures@extension.amarullz.com

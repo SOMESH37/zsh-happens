@@ -1,0 +1,5 @@
+app.zen_browser.zen
+com.mattjakeman.ExtensionManager
+net.nokyan.Resources
+page.tesk.Refine
+re.sonny.Junction
